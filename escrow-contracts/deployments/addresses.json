@@ -1,0 +1,10 @@
+{
+  "31337": {
+    "network": "localhost",
+    "escrow": "0x0165878A594ca255338adfa4d48449f69242Eb8F"
+  },
+  "11155111": {
+    "network": "sepolia",
+    "escrow": "0x1C5F0f6111F3d7A0e5f10d7ba6Cb3a1eC7301Df6"
+  }
+}
